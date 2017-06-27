@@ -12,7 +12,7 @@
 ## 三. User assets part
 * #### [user main assets information](https://github.com/bitstarcom/BitStar-API-English/wiki/用户主资产信息)
 * #### [User sub-account information (contract asset)](https://github.com/bitstarcom/BitStar-API-English/wiki/用户子账号信息（合约资产）)
-* #### [User sub-account information (contract asset)](https://github.com/bitstarcom/BitStar-API-English/wiki/主资产向子账号转入)
+* #### [main asset transfers to sub-account](https://github.com/bitstarcom/BitStar-API-English/wiki/主资产向子账号转入)
 * #### [sub-account transfers to main asset](https://github.com/bitstarcom/BitStar-API-English/wiki/子账号向主资产转出)
 ## 四. Trade part
 * #### [place order](https://github.com/bitstarcom/BitStar-API-English/wiki/下单)
