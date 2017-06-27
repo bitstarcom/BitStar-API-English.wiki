@@ -1,7 +1,7 @@
 **URI:**    
         https://www.bitstar.com/api/v1/fund/transferToSub/{contractCode}/{amount}（POST）   
     **Parameter description：**  
-        contractCode：See the first chapter（[General parameter specification](https://github.com/bitstarcom/BitStar-API/wiki/General-parameter-specification)）        
+        contractCode：See the first chapter（[General parameter specification](https://github.com/bitstarcom/BitStar-API-English/wiki/General-parameter-specification)）        
         amount transfer amount     
     **Return value format：**    
 
