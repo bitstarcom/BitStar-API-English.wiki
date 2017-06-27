@@ -4,7 +4,7 @@
 * #### [General parameter specification](https://github.com/bitstarcom/BitStar-API-English/wiki/General-parameter-specification)
 * #### [Generic error type description](https://github.com/bitstarcom/BitStar-API-English/wiki/Generic-error-type-description)
 ## 二. Market part
-* #### [Ticker information](https://github.com/bitstarcom/BitStar-API-English/wiki/Ticker信息)
+* #### [Ticker information](https://github.com/bitstarcom/BitStar-API-English/wiki/Ticker-Information)
 * #### [depth information](https://github.com/bitstarcom/BitStar-API-English/wiki/深度信息)
 * #### [Latest transaction record](https://github.com/bitstarcom/BitStar-API-English/wiki/最新成交记录)
 * #### [K line information](https://github.com/bitstarcom/BitStar-API-English/wiki/K线信息)
