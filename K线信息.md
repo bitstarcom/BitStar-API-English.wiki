@@ -1,7 +1,7 @@
 **URI：**  
     　　https://www.bitstar.com/api/v1/market/kline/{businessType}/{ktype}?size={size} （GET）  
     **Parameter description：**  
-    businessType：See the first chapter（[General parameter specification](https://github.com/bitstarcom/BitStar-API-English/wiki/通用参数说明)）    
+    businessType：See the first chapter（[General parameter specification](https://github.com/bitstarcom/BitStar-API-English/wiki/General-parameter-specification)）    
             ktype The kline type   
             　　1min：one minute kline ，  
             　　5min：five minute kline ，  
