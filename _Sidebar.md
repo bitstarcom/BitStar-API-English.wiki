@@ -2,7 +2,7 @@
 ## 一. generic part
 * #### [Call mode description](https://github.com/bitstarcom/BitStar-API-English/wiki/Call-mode-description)
 * #### [General parameter specification](https://github.com/bitstarcom/BitStar-API-English/wiki/General-parameter-specification)
-* #### [Generic error type description](https://github.com/bitstarcom/BitStar-API-English/wiki/通用错误类型说明)
+* #### [Generic error type description](https://github.com/bitstarcom/BitStar-API-English/wiki/Generic-error-type-description)
 ## 二. Market part
 * #### [Ticker information](https://github.com/bitstarcom/BitStar-API-English/wiki/Ticker信息)
 * #### [depth information](https://github.com/bitstarcom/BitStar-API-English/wiki/深度信息)
