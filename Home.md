@@ -1,6 +1,6 @@
 # REST API
 ## 一. generic part
-* #### [Call mode description](https://github.com/bitstarcom/BitStar-API-English/wiki/调用方式说明)
+* #### [Call mode description](https://github.com/bitstarcom/BitStar-API-English/wiki/Call mode description)
 * #### [General parameter specification](https://github.com/bitstarcom/BitStar-API-English/wiki/通用参数说明)
 * #### [Generic error type description](https://github.com/bitstarcom/BitStar-API-English/wiki/通用错误类型说明)
 ## 二. Market part
