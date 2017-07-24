@@ -12,6 +12,8 @@
 3. **contractCode**  
 
    - swap-btc 　  
+   - swap-eth 　 
+   - swap-etc 　 
    
 4. **tradeType**  
 
