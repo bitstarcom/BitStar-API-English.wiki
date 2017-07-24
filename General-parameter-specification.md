@@ -1,9 +1,13 @@
 1. **businessType**
    - swap-btc-cny　  btc to cny contracts  
+   - swap-eth-cny　  eth to cny contracts  
+   - swap-etc-cny　  etc to cny contracts  
    
 2. **currency**   
 
    - btc 　   
+   - eth 　   
+   - etc 　   
    
 3. **contractCode**  
 
