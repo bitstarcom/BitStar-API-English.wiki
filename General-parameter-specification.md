@@ -2,18 +2,21 @@
    - swap-btc-cny　  btc to cny contracts  
    - swap-eth-cny　  eth to cny contracts  
    - swap-etc-cny　  etc to cny contracts  
+   - swap-ltc-cny　  ltc to cny contracts 
    
 2. **currency**   
 
    - btc 　   
    - eth 　   
-   - etc 　   
+   - etc 　  
+   - ltc 
    
 3. **contractCode**  
 
    - swap-btc 　  
    - swap-eth 　 
    - swap-etc 　 
+   - swap-ltc 　 
    
 4. **tradeType**  
 
