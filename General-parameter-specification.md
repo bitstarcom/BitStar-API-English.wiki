@@ -1,9 +1,9 @@
 1. **businessType**
-   - swap-btc-cny　  btc to cny contracts  
-   - swap-eth-cny　  eth to cny contracts  
-   - swap-etc-cny　  etc to cny contracts  
-   - swap-ltc-cny　  ltc to cny contracts 
-   - swap-bcc-cny　  bcc to cny contracts 
+   - swap-btc-usd　  btc to usd contracts  
+   - swap-eth-usd　  eth to usd contracts  
+   - swap-etc-usd　  etc to usd contracts  
+   - swap-ltc-usd　  ltc to usd contracts 
+   - swap-bcc-usd　  bcc to usd contracts 
    
 2. **currency**   
 
