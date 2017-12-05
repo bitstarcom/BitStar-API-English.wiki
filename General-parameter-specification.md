@@ -3,7 +3,7 @@
    - swap-eth-usd　  eth to usd contracts  
    - swap-etc-usd　  etc to usd contracts  
    - swap-ltc-usd　  ltc to usd contracts 
-   - swap-bcc-usd　  bcc to usd contracts 
+   - swap-bch-usd　  bch to usd contracts 
    
 2. **currency**   
 
@@ -11,7 +11,7 @@
    - eth 　   
    - etc 　  
    - ltc 
-   - bcc 
+   - bch 
    
 3. **contractCode**  
 
@@ -19,7 +19,7 @@
    - swap-eth 　 
    - swap-etc 　 
    - swap-ltc 　 
-   - swap-bcc 
+   - swap-bch 
    
 4. **tradeType**  
 
